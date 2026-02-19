@@ -1,0 +1,1 @@
+# wt-guidestar-assets
